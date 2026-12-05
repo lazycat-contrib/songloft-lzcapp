@@ -18,8 +18,8 @@ application:
 services:
   songloft-app:
     # songloft/songloft:2.9.6
-    # upstream: songloft/songloft:2.13.14
-    image: songloft/songloft:2.13.14
+    # upstream: songloft/songloft:2.13.15
+    image: songloft/songloft:2.13.15
     environment:
       - ADMIN_USERNAME={{.U.admin_username}}
       - ADMIN_PASSWORD={{.U.admin_password}}
